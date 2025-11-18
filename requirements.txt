@@ -1,0 +1,6 @@
+Flask==2.3.2
+Flask-SQLAlchemy==3.0.3
+mysql-connector-python==8.1.0
+Flask-Migrate==4.0.4
+python-dotenv==1.0.0
+marshmallow==3.19.0
